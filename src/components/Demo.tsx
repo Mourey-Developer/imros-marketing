@@ -17,16 +17,18 @@ const DEFAULT_DATA: DemoData = {
 };
 
 const Demo = () => {
-  const [state, handleSubmit] = useForm("mgolozrr");
+  const [state, handleSubmit] = useForm(import.meta.env.VITE_FORMSPREE_ID);
   const [demos, setDemos] = useState<DemoData>({ ...DEFAULT_DATA });
 
-  if (state.succeeded && !state.submitting) {
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    await handleSubmit(e);
     toast.success("Request sent successfully! We'll be in touch soon.", {
       duration: 5000,
       position: "top-center",
     });
     setDemos({ ...DEFAULT_DATA });
-  }
+  };
 
   return (
     <section
@@ -43,7 +45,7 @@ const Demo = () => {
           </p>
         </div>
         <div className="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
-          <form onSubmit={handleSubmit} className="space-y-6">
+          <form onSubmit={onSubmit} className="space-y-6">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
                 <label
@@ -68,7 +70,7 @@ const Demo = () => {
                   className="block text-sm font-medium text-gray-700 mb-1"
                   htmlFor="company"
                 >
-                  Company Name <span className="text-red-500">*</span>
+                  Agency Name <span className="text-red-500">*</span>
                 </label>
                 <input
                   className="w-full px-4 py-3 rounded-lg border border-gray-300 bg-gray-50 text-gray-900 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-shadow"

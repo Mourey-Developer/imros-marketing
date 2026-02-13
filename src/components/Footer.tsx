@@ -10,12 +10,19 @@ const Footer = () => {
             iMROS
           </span>
         </div>
-        <div className="flex items-center gap-2 mb-8 text-sm text-gray-500">
-          <span className="material-icons text-base">email</span> hello@imros.io
+        <div className="flex flex-col gap-2 mb-8 text-sm text-gray-500 items-center">
+          <div className="flex items-center gap-2">
+            <span className="material-icons text-base">Phone:</span>
+            <span>+639235086529</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="material-icons text-base">Email:</span>
+            <span>sales.imros@gmail.com</span>
+          </div>
         </div>
         <div className="border-t border-gray-200 pt-8 w-full flex justify-center text-center">
           <p className="text-xs text-gray-400">
-            © 2024 iMROS Inc. All rights reserved.
+            © 2026 iMROS Inc. All rights reserved.
           </p>
         </div>
       </div>

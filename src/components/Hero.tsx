@@ -6,20 +6,30 @@ const Hero = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="max-w-2xl text-left">
+            <p className="text-sm font-semibold uppercase tracking-widest text-primary mb-4">
+              For DMW-Licensed Agency Owners
+            </p>
             <h1 className="text-5xl lg:text-6xl font-display font-bold text-text-heading leading-[1.1] mb-6">
-              One Platform. Total Operational Control
+              Still Managing Your Agency Manually?
             </h1>
+            <p className="text-lg text-gray-500 mb-3 leading-relaxed max-w-lg">
+              There's a smarter way.
+            </p>
             <p className="text-lg text-gray-500 mb-8 leading-relaxed max-w-lg">
-              iMROS centralizes your workflows, applicants, finance, compliance,
-              and reporting — all in one intelligent system.
+              Screening. Documents. Deployment. All in one system.
+            </p>
+            <p className="text-sm text-gray-400 mb-8 leading-relaxed max-w-lg">
+              QMS Manual — Built for DMW Compliance
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 className="inline-flex justify-center items-center px-8 py-3.5 border border-transparent text-base font-medium rounded-lg text-white bg-primary hover:bg-primary-dark shadow-lg shadow-primary/25 transition-all"
                 href="#demo"
-                onClick={e => {
+                onClick={(e) => {
                   e.preventDefault();
-                  document.getElementById('demo')?.scrollIntoView({ behavior: 'smooth' });
+                  document
+                    .getElementById("demo")
+                    ?.scrollIntoView({ behavior: "smooth" });
                 }}
               >
                 Request a Demo

@@ -3,19 +3,21 @@ import {
   FactCheck,
   BarChart,
   Visibility,
+  SyncProblem,
+  MoneyOff,
 } from "@mui/icons-material";
 
 const Problem = () => {
   return (
     <section className="py-24 bg-background-light">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl font-display font-bold text-text-heading mb-4">
-            Managing Operations Shouldn’t Be This Hard
+            Managing Operations Shouldn't Be This Hard
           </h2>
           <p className="text-lg text-gray-500">
-            Modern recruitment agencies are juggling applicants, compliance,
-            finance, and welfare — often across disconnected tools.
+            Without a unified system, agencies struggle with fragmented
+            processes, compliance risks, and zero real-time visibility.
           </p>
         </div>
         <div className="grid md:grid-cols-2 gap-8">
@@ -25,11 +27,11 @@ const Problem = () => {
             </div>
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                Scattered Applicant Records
+                No Applicant Self-Service or Tracking
               </h3>
               <p className="text-sm text-gray-500 leading-relaxed">
-                Critical applicant details live in emails, spreadsheets, and
-                different departments.
+                OFWs can't encode or track their own information, forcing staff
+                to manually handle every update and inquiry.
               </p>
             </div>
           </div>
@@ -39,39 +41,69 @@ const Problem = () => {
             </div>
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                Manual Process Monitoring
+                Blind Recruitment Progress Monitoring
               </h3>
               <p className="text-sm text-gray-500 leading-relaxed">
-                Staff spend hours updating statuses instead of moving applicants
-                forward.
+                No real-time view of where each applicant stands — document
+                completion, screening status, and deployment readiness are all
+                tracked manually.
               </p>
             </div>
           </div>
           <div className="bg-surface-light p-8 rounded-lg border border-gray-100 hover:shadow-soft transition-shadow flex items-start gap-4">
             <div className="shrink-0 w-12 h-12 bg-yellow-50 rounded-lg flex items-center justify-center text-yellow-600">
-              <BarChart fontSize="large" />
+              <Visibility fontSize="large" />
             </div>
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                Slow Decision-Making
+                No Deployed Worker Oversight
               </h3>
               <p className="text-sm text-gray-500 leading-relaxed">
-                Reports take too long, making it harder to react to issues
-                quickly.
+                Once workers are deployed, tracking their welfare and status
+                falls through the cracks without a centralized monitoring
+                system.
+              </p>
+            </div>
+          </div>
+          <div className="bg-surface-light p-8 rounded-lg border border-gray-100 hover:shadow-soft transition-shadow flex items-start gap-4">
+            <div className="shrink-0 w-12 h-12 bg-emerald-50 rounded-lg flex items-center justify-center text-emerald-500">
+              <MoneyOff fontSize="large" />
+            </div>
+            <div>
+              <h3 className="text-lg font-semibold text-gray-900 mb-2">
+                Disorganized Finance & FRA Records
+              </h3>
+              <p className="text-sm text-gray-500 leading-relaxed">
+                Collections, billings, and Foreign Recruitment Agency records
+                are scattered — making audits stressful and error-prone.
+              </p>
+            </div>
+          </div>
+          <div className="bg-surface-light p-8 rounded-lg border border-gray-100 hover:shadow-soft transition-shadow flex items-start gap-4">
+            <div className="shrink-0 w-12 h-12 bg-purple-50 rounded-lg flex items-center justify-center text-purple-500">
+              <SyncProblem fontSize="large" />
+            </div>
+            <div>
+              <h3 className="text-lg font-semibold text-gray-900 mb-2">
+                Outdated Systems & DMW Compliance Gaps
+              </h3>
+              <p className="text-sm text-gray-500 leading-relaxed">
+                Legacy tools don't keep up with evolving DMW standards, leaving
+                agencies exposed to compliance violations.
               </p>
             </div>
           </div>
           <div className="bg-surface-light p-8 rounded-lg border border-gray-100 hover:shadow-soft transition-shadow flex items-start gap-4">
             <div className="shrink-0 w-12 h-12 bg-gray-50 rounded-lg flex items-center justify-center text-gray-500">
-              <Visibility fontSize="large" />
+              <BarChart fontSize="large" />
             </div>
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                Lack of Real-Time Oversight
+                Data Security & Privacy Risks
               </h3>
               <p className="text-sm text-gray-500 leading-relaxed">
-                Leadership has no clear view of deployments, compliance, and
-                welfare cases.
+                Sensitive applicant and worker data stored in unsecured local
+                systems puts the agency at risk of breaches and non-compliance.
               </p>
             </div>
           </div>
